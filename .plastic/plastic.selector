@@ -1,0 +1,3 @@
+repository "MagnusEffect_UVC/MagnusEffect_UVC@15669684314979@cloud"
+  path "/"
+    smartbranch "/main"
